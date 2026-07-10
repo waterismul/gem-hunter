@@ -8,9 +8,11 @@ public class EnemySpawner : MonoBehaviour
     [SerializeField] private GameObject[] enemyPrefabs; //enemy type이 여러개
     [SerializeField] private Transform parentTransform;
     [SerializeField] private int enemyCount = 10;
+    [SerializeField] private EntityBase target;
 
     private Vector3 offset = new Vector3(0.5f, 0.5f, 0);
     private List<Vector3> possibleTiles = new List<Vector3>();
+    public static List<EntityBase> Enemies { get; private set; } = new List<EntityBase>();
 
     private void Awake()
     {
@@ -27,6 +29,8 @@ public class EnemySpawner : MonoBehaviour
 
             GameObject clone = Instantiate(enemyPrefabs[type], possibleTiles[index], Quaternion.identity, transform);
             clone.GetComponent<EnemyBase>().Initialize(parentTransform);
+            clone.GetComponent<EnemyFSM>().Setup(target);
+            Enemies.Add(clone.GetComponent<EntityBase>());
         }
     }
 

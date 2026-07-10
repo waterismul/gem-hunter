@@ -20,20 +20,22 @@ public class PlayerController : MonoBehaviour
     private void Update()
     {
         //플레이어의 이동 여부 검사
-        playerBase.IsMove = moveInput.x !=0 || moveInput.y !=0;
+        playerBase.IsMoved = moveInput.x !=0 || moveInput.y !=0;
         
         //플레이어 좌우 반전
         if(moveInput.x!=0)
             playerRenderer.SpriteFlipx(moveInput.x);
         
         //플레이어 애니메이션 재생
-        playerRenderer.OnMovement(playerBase.IsMove ? 1:0);
+        playerRenderer.OnMovement(playerBase.IsMoved ? 1:0);
         
         //먼지효과 재생
-        playerRenderer.OnFootStepEffect(playerBase.IsMove);
+        playerRenderer.OnFootStepEffect(playerBase.IsMoved);
         
         //플레이어 이동
         movement2D.MoveTo(moveInput);
+        //목표방향으로 플레이어/무기 회전
+        playerRenderer.LookRotation(playerBase);
     }
 
     public void OnMove(InputAction.CallbackContext context)
