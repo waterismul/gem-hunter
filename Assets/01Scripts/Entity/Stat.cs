@@ -16,16 +16,16 @@ public class Stat
     [SerializeField] private float bonusValue;//아이템, 스킬 등으로 증가하는 추갓값
     
     public StatType StatType=>statType;
-    public float value => Mathf.Clamp(defaultValue + bonusValue, minValue, maxValue);
+    public float Value => Mathf.Clamp(defaultValue + bonusValue, minValue, maxValue);
 
     public float DefaultValue
     {
         get => defaultValue;
         set
         {
-            float prev = value;
+            float prev = Value;
             defaultValue = Mathf.Clamp(value, minValue, maxValue);
-            TryInvokeValueChangedEvent(prev, defaultValue);
+            TryInvokeValueChangedEvent(prev, Value);
         }
     }
 
@@ -52,4 +52,6 @@ public class Stat
 }
 
 public enum StatType{Damage=0, CooldownTime, CriticalChance, 
-    CriticalMultiplier, HP, Evasion,}
+    CriticalMultiplier, HP, Evasion,
+    MetastasisCount, HPRecovery, ProjectileCount,
+}

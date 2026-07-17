@@ -11,7 +11,8 @@ public class EnemyBase : EntityBase
 
     protected override void Setup()
     {
-        stats.maxHP = 100 + 50 * (stats.level - 1); //기본(100) + 추가(50*(레벨-1))
+        //기본체력은 DefaultValue에 할당하므로 추가체력(BonusValue)만설정
+        Stats.GetStat(StatType.HP).BonusValue = 50 * (Stats.level - 1);
         base.Setup();
     }
 

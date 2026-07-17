@@ -12,9 +12,9 @@ GameObject:
   - component: {fileID: -7573537628714984977}
   - component: {fileID: 2138103205602326759}
   - component: {fileID: 1397703406916386960}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Enemy_00_RedGem
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -52,13 +52,43 @@ MonoBehaviour:
   stats:
     level: 1
     exp: 0
-    damage: 25
-    cooldownTime: 1.5
-    criticalChance: 0.05
-    criticalMultiplier: 2
-    currentHP: 100
-    maxHP: 100
-    evasion: 0.05
+    currentHP:
+      statType: 4
+      maxValue: 9999
+      minValue: 0
+      defaultValue: 100
+      bonusValue: 0
+    stats:
+    - statType: 0
+      maxValue: 9999
+      minValue: 1
+      defaultValue: 25
+      bonusValue: 0
+    - statType: 1
+      maxValue: 9999
+      minValue: 0.2
+      defaultValue: 1.5
+      bonusValue: 0
+    - statType: 2
+      maxValue: 1
+      minValue: 0
+      defaultValue: 0.05
+      bonusValue: 0
+    - statType: 3
+      maxValue: 9999
+      minValue: 0
+      defaultValue: 100
+      bonusValue: 0
+    - statType: 4
+      maxValue: 99999
+      minValue: 0
+      defaultValue: 100
+      bonusValue: 0
+    - statType: 5
+      maxValue: 0.9
+      minValue: 0
+      defaultValue: 0.05
+      bonusValue: 0
   middlePoint: {fileID: 538655930675274498}
   hudPoint: {fileID: 5509347511570360460}
   uiPrefab: {fileID: 902934361386992865, guid: f7b52bfcf665d0d459a6944d5445e30f, type: 3}
@@ -122,7 +152,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5509347511570360460}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: HUDPoint
   m_TagString: Untagged
   m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
@@ -154,7 +184,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6711607239968956944}
   - component: {fileID: 3666902402789127707}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Shadow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -247,7 +277,7 @@ GameObject:
   - component: {fileID: 953696883472159726}
   - component: {fileID: 2150437558373577698}
   - component: {fileID: 3954522070532961230}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: EnemyRenderer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -360,7 +390,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 538655930675274498}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MiddlePoint
   m_TagString: Untagged
   m_Icon: {fileID: 7422848464349959988, guid: 0000000000000000d000000000000000, type: 0}
@@ -391,7 +421,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1026062188579622564}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Renderer
   m_TagString: Untagged
   m_Icon: {fileID: 0}

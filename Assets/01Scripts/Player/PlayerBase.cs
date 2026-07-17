@@ -13,6 +13,7 @@ public class PlayerBase : EntityBase
         if (Target == null) targetMark.gameObject.SetActive(false);
 
         SearchTarget();
+        Recovery();
     }
 
     private void SearchTarget()
@@ -41,5 +42,16 @@ public class PlayerBase : EntityBase
     private void Awake()
     {
         base.Setup();
+    }
+
+    private void Recovery()
+    {
+        //체력회복
+        if (Stats.CurrentHP.DefaultValue < Stats.GetStat(StatType.HP).Value)
+            Stats.CurrentHP.DefaultValue += Time.deltaTime * Stats.GetStat(StatType.HPRecovery).Value;
+        else
+        {
+            Stats.CurrentHP.DefaultValue = Stats.GetStat(StatType.HP).Value;
+        }
     }
 }
