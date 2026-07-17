@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public enum SkillType{Buff=0,}
+public enum SkillType{Buff=0, Emission,}
 public enum SkillElement{None=-1, Ice=100, Fire, Wind, Light, Dark, Count=5}
 
 [CreateAssetMenu(fileName = "NewSkill", menuName = "SkillAsset", order =0)]
@@ -18,4 +18,11 @@ public class SkillTemplate : ScriptableObject
     public Sprite enableIcon; //스킬 습득 아이콘
 
     [Header("버프스킬")] public List<Stat> buffStatList; //버프스킬
+
+    [Header("공격 스킬")] 
+    public List<Stat> attackBaseStats;//공격 스킬 스탯 정보
+    public List<Stat> attackBuffStats;//레벨업 시 추가 스택
+    public GameObject projectile;//발사체 프리팹
+    
+    
 }

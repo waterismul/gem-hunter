@@ -139,8 +139,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 484ec3732a6245c43bd891ec4f764626, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileGad
-  hitEffect: {fileID: 2747324661698029524, guid: b03fe59455e0af841b4278662ef8d1bc, type: 3}
+  hitEffect: {fileID: 6493962059885129330, guid: 25ea07172e44a3f48a6f18e4acaf1393, type: 3}
   damageText: {fileID: 5816902027284381145, guid: 950878b97b320e746bbd8e903cd89f2c, type: 3}
+  metaRadius: 4
 --- !u!1 &6869927187196764125
 GameObject:
   m_ObjectHideFlags: 0

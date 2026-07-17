@@ -14,8 +14,19 @@ public class Stat
     [SerializeField] private float minValue; //최솟값
     [SerializeField] private float defaultValue;//기본값
     [SerializeField] private float bonusValue;//아이템, 스킬 등으로 증가하는 추갓값
+
+    public void CopyData(Stat newStat)
+    {
+        statType = newStat.StatType;
+        maxValue = newStat.maxValue;
+        minValue = newStat.minValue;
+        defaultValue=newStat.DefaultValue;
+        bonusValue = newStat.BonusValue;
+    }
     
     public StatType StatType=>statType;
+    public float MaxValue=>maxValue;
+    public float MinValue=>minValue;
     public float Value => Mathf.Clamp(defaultValue + bonusValue, minValue, maxValue);
 
     public float DefaultValue

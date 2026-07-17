@@ -16,8 +16,8 @@ MonoBehaviour:
   skillType: 0
   element: 100
   maxLevel: 10
-  description: "\uC77C\uBC18 \uACF5\uACA9\uC5D0 \uD06C\uB9AC\uD2F0\uCEEC \uACF5\uACA9\uB825
-    \uC99D\uAC00\n\uC77C\uBC18 \uACF5\uACA9\uC5D0 \uD06C\uB9AC\uD2F0\uCEEC \uD655\uB960
+  description: "\uC77C\uBC18 \uACF5\uACA9\uC758 \uD06C\uB9AC\uD2F0\uCEEC \uACF5\uACA9\uB825
+    \uC99D\uAC00\n\uC77C\uBC18 \uACF5\uACA9\uC758 \uD06C\uB9AC\uD2F0\uCEEC \uD655\uB960
     \uC99D\uAC00"
   disableIcon: {fileID: 21300000, guid: 69f5585536df8704bb091055a589cca2, type: 3}
   enableIcon: {fileID: 21300000, guid: 9a8468ea9cda6c14fb212982d11cdbcb, type: 3}
@@ -32,3 +32,21 @@ MonoBehaviour:
     minValue: 0
     defaultValue: 0.2
     bonusValue: 0
+  attackBaseStats:
+  - statType: 1
+    maxValue: 5
+    minValue: 2.5
+    defaultValue: 5
+    bonusValue: 0
+  - statType: 8
+    maxValue: 1
+    minValue: 1
+    defaultValue: 1
+    bonusValue: 0
+  attackBuffStats:
+  - statType: 0
+    maxValue: 0
+    minValue: 0
+    defaultValue: 100
+    bonusValue: 0
+  projectile: {fileID: 0}
